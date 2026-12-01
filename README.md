@@ -162,9 +162,4 @@ Dans ApiClient.java, vérifier que le port utilisé pour contacter le serveur co
 
 
 
-👥 Auteurs
-
-
-
-Eya Ben Maiz - Projet réalisé avec Oumayma Bouaoija — 2ème année GII, ENET'Com.
 
